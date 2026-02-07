@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- sweetalert2 -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <title> Portafolio Sesiones de Usuarios</title>
+</head>
+<body>
+    <div class="container">
+
+        <!-- Header  -->
+        <header class="header">
+           <h1><strong>Sesiones de Usuario</strong>👥 - Módulo 4</h1>
+
+           <p class="subtitle">Sistema de Sesiones + LocalStorage (Arreglos) </p>
+        </header>
+
+        <main class="main-content">
+            <!-- contenido de la sesión actual  -->
+            <section class="user-content">
+
+                <h2>👤 Sesión Actual</h2>
+                <div class="user-card" id="userCard">
+                    
+                     <p><strong>ID Usuario:</strong>
+                        <span id="userId">Invitado</span>
+                    </p>
+
+                     <p><strong>IP:</strong>
+                        <span id="userIP">-</span>
+                    </p>
+
+                     <p><strong>Iniciada:</strong> 
+                        <span id="sessionTime">-</span>
+                    </p>
+
+                     <p><strong>Almacenamiento:</strong> 
+                        <span id="storageType">LocalStorage</span>
+                    </p>
+
+                </div>
+            </section>
+
+            <!-- sección de select  -->
+            <section class="search-section">
+                <h2>🌎 Buscar Ciudad</h2>
+                <div class="select-group">
+                    <select id="ciudadSelect">
+                        <option value="" >Selecciona una ciudad...</option>
+                        <option value="Santiago" >📍 Santiago</option>
+                        <option value="Valparaiso" >⚓ Valparaiso</option>
+                        <option value="Concepción" >🚢 Concepción</option>
+                        <option value="La Serena" >🌑 La Serena</option>
+                        <option value="Viña del Mar" >🎤 Viña del Mar</option>
+                        <option value="Antofagasta" >⛵ Antofagasta</option>
+                        <option value="Temuco" >🌲Temuco</option>
+                        <option value="Puerto Montt" >⛪ Puerto Montt</option>
+                        <option value="Iquique" >⛵ Iquique</option>
+                        <option value="Copiapó" >🌵 Copiapó</option>
+                        <option value="Rancagua" >🌄 Rancagua</option>
+                        <option value="Talca" >⛺ Talca</option>
+                        <option value="Chillán" >🏂 Chillán</option>
+                        <option value="Osorno" >🌋 Osorno</option>
+                        <option value="Punta Arenas" >🐧 Punta Arenas</option>
+                    </select>
+                    <button onclick="buscarLocalizacion()">🔍 Consultar</button>
+                </div>
+            </section>
+
+             <!-- cuadro de historial -->
+            <section>
+                <h2>📋 Historial (<span id="historialCount">0</span>/10)</h2>
+                <div id="historialList"></div>
+                <div class="actions">
+                    <button onclick="limpiarHistorial()"   class="clear-btn">🗑️ Limpiar</button>
+                    <button onclick="cambiarAlmacenamiento()" class="toogle-btn">🔃 Cambiar Storage</button>
+                </div>
+
+            </section>
+
+        </main>
+
+
+    </div>
+    
+    <script src="js/app.js"></script>
+</body>
+</html>
